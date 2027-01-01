@@ -1,0 +1,13 @@
+{
+  "main_branch": "main",
+  "worktrees": "../nn-canary-worktrees",
+  "setup": [],
+  "checks": [["", "python3 -m compileall -q ."]],
+  "tests": [["", "python3 -m unittest"]],
+  "required_test": "python3 -m unittest",
+  "test_selection": "all",
+  "manager": "design_to_main_manager",
+  "reviewers": ["claude"],
+  "review_rules": [],
+  "github_checks": "none"
+}
